@@ -1,0 +1,3 @@
+logged_at_utc,symbol,strategy,timeframe,event,side,price,alert_time,exchange,volatility_regime,risk_pct,order_id
+2026-04-13T20:12:00.547108+00:00,SOLUSDT,MBC_FBC_2H,2H,entry,short,150.0,2026-04-14T10:00:00Z,BINANCE,HIGH,0.5,MOCK-20260413201200
+2026-04-13T21:10:38.940510+00:00,SOLUSDT,MBC_FBC_2H,2H,entry,short,150.0,153.0,2026-04-14T14:00:00Z,BINANCE,HIGH,0.5,MOCK-20260413211038,50.0,16.666667,2500.0,2.0

@@ -1,0 +1,4 @@
+logged_at_utc,event_type,symbol,message,order_id,timeframe,side,price
+2026-04-13T20:12:00.548176+00:00,entry_accepted,SOLUSDT,Entry accepted,MOCK-20260413201200,2H,short,150.0
+2026-04-13T20:12:15.401276+00:00,exit_processed,SOLUSDT,Exit processed,2H,short,145.0,True,MOCK-20260413201200
+2026-04-13T21:10:38.941663+00:00,entry_accepted,SOLUSDT,Entry accepted,MOCK-20260413211038,2H,short,150.0,16.666667,2500.0
